@@ -1,0 +1,66 @@
+.catalog-products
+    // .catalog-products__header
+    &__header
+        margin-bottom: 20px
+        font-size: 24px
+        font-weight: 700
+
+    // .catalog-products__wrapper
+    &__wrapper
+        display: grid
+        grid-gap: 10px
+        grid-template-columns: repeat(auto-fit, 32%)
+
+    .product
+        // .product__background
+        &__background
+            width: 100%
+
+        // .product__name
+        &__name
+            font-size: 16px
+            margin-top: 6px
+
+        // .product__content
+        &__content
+            margin-top: 15px
+
+        // .product__buttons
+        &__buttons
+            //margin-top: 10px
+            display: flex
+            align-items: center
+
+        // .product__add-button
+        &__add-button
+            background-color: #C20102
+            padding: 8px
+            transition: ease-in-out .5s
+
+            // .product__add-button:hover
+            &:hover
+                background-color: #FF1016
+
+        // .product__counter
+        &__counter
+            width: 20%
+
+            // .product__counter-minus
+            &-minus
+                cursor: pointer
+
+            // .product__counter-input
+            &-input
+                width: 50%
+                text-align: center
+
+            // .product__counter-plus
+            &-plus
+                cursor: pointer
+
+        // .product.product-in-basket
+        &.product-in-basket
+
+            // .product.product-in-basket .product__add-button
+            .product__add-button
+                background-color: green

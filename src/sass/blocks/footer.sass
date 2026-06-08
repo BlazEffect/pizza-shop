@@ -1,0 +1,109 @@
+.footer
+    background-image: url("../images/footer.jpg")
+    background-size: cover
+    padding: 2% 0
+
+    .footer__info
+        display: flex
+        justify-content: center
+
+        .info
+            margin: 0 4%
+
+            .logo
+                display: flex
+                justify-content: flex-start
+                margin: 0 auto 30px
+
+                .logo__name
+                    text-transform: uppercase
+
+            .info__text
+                color: #7d7d7d
+
+            .info__name
+                margin: 8% 0 5%
+
+                text-transform: uppercase
+
+            .info__address
+                color: #7d7d7d
+
+            .info__contact
+                margin: 8% 0
+
+        .form
+            .callback
+                display: flex
+                justify-content: space-between
+                flex-wrap: wrap
+
+                .input
+                    height: 50px
+
+                    background-color: inherit
+                    border: solid 2px #464646
+                    margin: 20px 10px 0
+                    padding: 0 0 0 14px
+
+                    font-family: "CrimsonTextRegular", Arial, sans-serif
+                    font-style: italic
+                    font-weight: 600
+
+                    flex: 40%
+
+                .form__message
+                    background-color: inherit
+                    border: solid 2px #464646
+                    margin: 20px 0 0 10px
+                    padding: 14px 0 0 14px
+
+                    font-family: "CrimsonTextRegular", Arial, sans-serif
+                    font-style: italic
+                    font-weight: 600
+
+                    width: 98.3%
+                    height: 90px
+
+                    resize: none
+
+                .callback__button
+                    padding: rem(12) rem(22)
+                    margin: 20px 0 0 10px
+
+                    font-family: "MontserratRegular", Arial, sans-serif
+                    color: #cacaca
+                    background-color: #464646
+
+@media (max-width: 650px)
+    .footer
+        .footer__info
+            flex-direction: column
+            align-items: center
+
+            .info
+                .logo
+                    margin: 0 auto 14px
+
+                    justify-content: center
+
+            .form
+                .callback
+                    .form__message
+                        width: 96.7%
+
+@media (max-width: $tablet)
+    .footer
+        .footer__info
+            .form
+                .callback
+                    .form__message
+                        width: 94.7%
+
+@media (max-width: $mobileSmall)
+    .footer
+        .footer__info
+            .form
+                .callback
+                    .form__message
+                        width: 93.8%

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>MVC shop</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" type="text/css" href="../css/main.css">
+    <link rel="stylesheet" type="text/css" href="../css/custom.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__top container">
+            <div class="header__menu--burger">
+                <span></span>
+            </div>
+
+            <div class="logo">
+                <img src="../images/logo.jpg" class="logo__img" alt="logo">
+            </div>
+
+            <div class="header-search">
+                <form class="search-form">
+                    <input type="text" class="search-form__input" placeholder="Поиск продуктов">
+                </form>
+            </div>
+
+            <div class="profile">
+                <a class="profile__link">Вход</a>
+            </div>
+
+            <div class="header__auth-popup">
+                <span>×</span>
+                <p>Авторизация</p>
+
+                <form class="auth-form">
+                    <input type="text" class="auth-form__login" placeholder="Логин">
+                    <input type="password" class="auth-form__password" placeholder="Пароль">
+
+                    <button class="auth-form__submit" type="submit">Войти</button>
+                    <a class="auth-form__link" href="#">Зарегестироваться</a>
+                </form>
+            </div>
+        </div>
+
+        <div class="header__submenu">
+            <ul class="header-submenu container">
+                <li class="header-submenu__item">
+                    <a class="header-submenu__link" href="#">Ссылка 1</a>
+                </li>
+                <li class="header-submenu__item">
+                    <a class="header-submenu__link" href="#">Ссылка 2</a>
+                </li>
+                <li class="header-submenu__item">
+                    <a class="header-submenu__link" href="#">Ссылка 3</a>
+                </li>
+                <li class="header-submenu__item">
+                    <a class="header-submenu__link" href="#">Ссылка 4</a>
+                </li>
+                <li class="header-submenu__item">
+                    <a class="header-submenu__link" href="#">Ссылка 5</a>
+                </li>
+                <li class="header-submenu__item">
+                    <a class="header-submenu__link" href="#">Ссылка 6</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="darkening-main"></div>
+
+    <main class="main">
+        <div class="not-found container">
+            <h2 class="not-found__h2">Whoops</h2>
+            <h1 class="not-found__h1">404</h1>
+            <p class="not-found__text">Страница не найдена. Нажмите чтобы перейти на <a href="/" class="not-found__link">Главную страницу</a></p>
+        </div>
+    </main>
+
+    <script src="../libs/jquery.js"></script>
+    <script src="../js/main.js"></script>
+</body>
